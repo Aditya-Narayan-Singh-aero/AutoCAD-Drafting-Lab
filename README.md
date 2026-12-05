@@ -198,6 +198,11 @@ Welcome to my repository for computer-aided drafting and technical graphics! Thi
   * **Description:** Hollow pipe fitting modeled using LOFT, SWEEP, and SHELL operations.
   * **Folder:** `Day44-Loft-Sweep-Shell-Pipe-Fitting/`
 
+* **Soil Health Sensor (Day 46)**
+  * **Description:** Drafting and model of a soil health sensor.
+  * **Files:** AutoCAD drawing (`Soil Health Sensor.dwg`) and PDF drawing (`Soil Health Sensor.pdf`).
+  * **Folder:** `Day46-Soil-Health-Sensor/`
+
 ---
 
 ## 🛠️ Skills Covered
@@ -233,3 +238,9 @@ Welcome to my repository for computer-aided drafting and technical graphics! Thi
 ## 📈 Future Goals
 
 As I advance through core drafting operations, this repository will evolve from basic 2D component profiles to complex orthographic projections, isometric technical views, sectional assemblies, and standard engineering graphics layouts.
+
+---
+
+## End of Course
+
+Projects 45 and 46 mark the completion of this repository and the end of the AutoCAD drafting course.
