@@ -198,6 +198,10 @@ Welcome to my repository for computer-aided drafting and technical graphics! Thi
   * **Description:** Hollow pipe fitting modeled using LOFT, SWEEP, and SHELL operations.
   * **Folder:** `Day44-Loft-Sweep-Shell-Pipe-Fitting/`
 
+* **Windmill**
+  * **Description:** AutoCAD windmill drafting and modeling project.
+  * **Folder:** `Day45-Windmill/`
+
 ---
 
 ## 🛠️ Skills Covered
