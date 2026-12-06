@@ -202,6 +202,10 @@ Welcome to my repository for computer-aided drafting and technical graphics! Thi
   * **Description:** AutoCAD windmill drafting and modeling project.
   * **Folder:** `Day45-Windmill/`
 
+* **Soil Health Sensor**
+  * **Description:** AutoCAD drafting and model of a soil health sensor.
+  * **Folder:** `Day46-Soil-Health-Sensor/`
+
 ---
 
 ## 🛠️ Skills Covered
@@ -237,3 +241,7 @@ Welcome to my repository for computer-aided drafting and technical graphics! Thi
 ## 📈 Future Goals
 
 As I advance through core drafting operations, this repository will evolve from basic 2D component profiles to complex orthographic projections, isometric technical views, sectional assemblies, and standard engineering graphics layouts.
+
+## Course Completion
+
+Projects 45 and 46 mark the completion of this repository and the end of the AutoCAD drafting course.
